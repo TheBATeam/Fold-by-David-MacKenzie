@@ -1,6 +1,6 @@
 @Echo off
 cls
-Title Fold - Demo - www.thebateam.org
+Title Fold - Demo - https://batch-man.com
 
 Set "Path=%Path%;%CD%;%CD%\files"
 Echo. Trying to Read, Demo.txt file...&Echo.&Echo.
